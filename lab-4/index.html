@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JS Interactive Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <h2>AYUJS Site</h2>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+
+        <li class="dropdown">
+            <button id="menuBtn">Menu ▼</button>
+            <ul class="dropdown-content" id="dropdownMenu">
+                <li><a href="#">HTML</a></li>
+                <li><a href="#">CSS</a></li>
+                <li><a href="#">JavaScript</a></li>
+            </ul>
+        </li>
+    </ul>
+
+    <button id="themeBtn">🌙</button>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+    <h1 id="title">JavaScript Interactive Website</h1>
+    <p id="description">Real-world beginner JavaScript demo</p>
+</section>
+
+<!-- Alert -->
+<div class="alert" id="alertBox">
+    Welcome to JavaScript Lab
+    <span id="closeAlert">✖</span>
+</div>
+
+<!-- Action Buttons -->
+<div class="actions">
+    <button id="textBtn">Change Text</button>
+    <button id="colorBtn">Change Color</button>
+    <button id="cardBtn">Add Card</button>
+</div>
+
+<!-- Cards Container -->
+<div class="card-container" id="container"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

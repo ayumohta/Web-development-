@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+     
+     <style>
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: url("bag.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #8e99c7;
+}
+
+.hero::before{
+content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: linear-gradient(rgba(25, 0, 0, 0.863), rgba(116, 142, 146, 0.402)),
+              url("images/bg.jpg") no-repeat center center / cover;
+
+  background-attachment: fixed;  /* 🔹 Parallax Effect */
+  filter: black(3px);             /* 🔹 Blur Effect (adjust if needed) */
+
+  z-index: -1;
+}
+
+header {
+  padding: 15px 40px;
+  background: rgb(49, 62, 101);
+  backdrop-filter: blur(100px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+header .logo { font-size: 20px; font-weight: bold; color: #38bdf8; }
+header ul { display: flex; list-style: none; }
+header ul li { margin-left: 20px; }
+header ul li a { text-decoration: none; color: #81c4cb; transition: 0.3s; }
+header ul li a:hover { color: #68174e; }
+
+.profile {
+  width: 280px; height: 280px; border-radius: 50%;
+  border: 4px groove #38bdf8;
+  box-shadow: 0 0 30px rgba(47, 103, 125, 0.7);
+  object-fit: cover;
+}
+
+.social-links { margin-top: 20px; display: flex; gap: 15px; }
+.social-icon { font-size: 30px; color: rgb(128, 157, 203); transition: 0.3s; }
+.social-icon:hover { transform: scale(1.2); color: #010b14; }
+
+
+     </style>
+
+</head>
+<body>
+
+      <header>
+    <div class="logo">my portfolio</div>
+    <nav>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class=hero style="display: flex; justify-content: space-between; align-items: center; padding: 00px;">  
+    <div>
+      <h1 style="color: rgb(169, 137, 97);">Hello, I'm Garv</h1>
+      <p>I’m a motivated learner with a strong interest in growth and innovation. I enjoy taking on challenges, learning from experiences, and pushing myself toward new goals.</p>
+     <h2 style="color: rgb(221, 185, 141);"> Social links </h2>
+     <div class="social-links">
+        <a href="https://github.com/ayumohta" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/gravmohta" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
+         <a href="https://wa.me/+916375478444" target="_blank" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+      </div>
+     </div>
+     <div >
+      <img src="me.jpg" alt="My Photo" class="profile">
+    </div>
+   </section>
+
+</body>
+</html>

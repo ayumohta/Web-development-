@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Recommendation</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#111;
+    padding:30px;
+    color:white;
+}
+
+.heading{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.heading h1{
+    font-size:45px;
+    color:red;
+}
+
+/* MAIN CONTAINER */
+
+.movie-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+/* MOVIE CARD */
+
+.card{
+    width:300px;
+    background:#1f1f1f;
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.3s;
+    box-shadow:0 0 10px rgba(255,255,255,0.1);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+   
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h2{
+    margin-bottom:10px;
+}
+
+.card-content p{
+    color:#ccc;
+    font-size:14px;
+    line-height:1.5;
+    margin-bottom:15px;
+}
+
+/* RATING + BUTTON */
+
+.bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.rating{
+    background:gold;
+    color:black;
+    padding:8px 14px;
+    border-radius:20px;
+    font-weight:bold;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    background:red;
+    color:white;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .movie-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:90%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="heading">
+    <h1>🎬 Movie Recommendation System</h1>
+</div>
+
+<div class="movie-container">
+
+    <!-- 1 -->
+    <div class="card">
+        <img src="https://images.news18.com/ibnlive/uploads/2019/01/Five-Solid-Reasons-to-Watch-Vicky-Kaushal%E2%80%99s-URI-The-Surgical-Strike-1.jpg" alt="">
+        <div class="card-content">
+            <h2>URI</h2>
+            <p>Indian army movie based on surgical strike mission.</p>
+            <div class="bottom">
+                <div class="rating">⭐ 8.5</div>
+                <button>Watch</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="card">
+        <img src="https://cdn.marvel.com/content/2x/avengersendgame_lob_mas_mob_01.jpg" alt="">
+        <div class="card-content">
+            <h2>Avengers Endgame</h2>
+            <p>Marvel superheroes fight to save the universe.</p>
+            <div class="bottom">
+                <div class="rating">⭐ 9.2</div>
+                <button>Watch</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="card">
+        <img src="https://i.etsystatic.com/35620590/r/il/057b63/4929690433/il_1080xN.4929690433_l4td.jpg" alt="">
+        <div class="card-content">
+            <h2>The Nun</h2>
+            <p>Horror movie with scary supernatural events.</p>
+            <div class="bottom">
+                <div class="rating">⭐ 7.9</div>
+                <button>Watch</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/M/MV5BNzc4ZWQ3NmYtODE0Ny00YTQ4LTlkZWItNTBkMGQ0MmUwMmJlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="">
+        <div class="card-content">
+            <h2>3 Idiots</h2>
+            <p>Bollywood comedy-drama about college life.</p>
+            <div class="bottom">
+                <div class="rating">⭐ 9.0</div>
+                <button>Watch</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/M/MV5BMTU2NjA1ODgzMF5BMl5BanBnXkFtZTgwMTM2MTI4MjE@._V1_.jpg" alt="">
+        <div class="card-content">
+            <h2>John Wick</h2>
+            <p>Action-packed assassin revenge thriller movie.</p>
+            <div class="bottom">
+                <div class="rating">⭐ 8.7</div>
+                <button>Watch</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="card">
+        <img src="https://miro.medium.com/v2/resize:fit:1200/1*YdW-g6mqSnnS5ogid99EYg.jpeg" alt="">
+        <div class="card-content">
+            <h2>Bahubali</h2>
+            <p>Epic Indian historical action fantasy movie.</p>
+            <div class="bottom">
+                <div class="rating">⭐ 8.9</div>
+                <button>Watch</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/S/pv-target-images/14db27b1570a8703e3975fddaa6b624bb2ca77ac7dbff925802102995b46420d.jpg" alt="">
+        <div class="card-content">
+            <h2>Interstellar</h2>
+            <p>Science fiction movie about space exploration.</p>
+            <div class="bottom">
+                <div class="rating">⭐ 9.1</div>
+                <button>Watch</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/8/8a/Drishyam_2015_film.jpg/250px-Drishyam_2015_film.jpg" alt="">
+        <div class="card-content">
+            <h2>Drishyam</h2>
+            <p>Thriller movie with suspense and crime mystery.</p>
+            <div class="bottom">
+                <div class="rating">⭐ 8.8</div>
+                <button>Watch</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 9 -->
+    <div class="card">
+        <img src="https://assets-prd.ignimgs.com/2023/09/04/blogroll-thumbnail-nunii-1693820607389.jpg" alt="">
+        <div class="card-content">
+            <h2>Conjuring</h2>
+            <p>Popular horror movie based on paranormal cases.</p>
+            <div class="bottom">
+                <div class="rating">⭐ 8.0</div>
+                <button>Watch</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 10 -->
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/pt/thumb/d/d2/Top_Gun_Maverick.jpg/250px-Top_Gun_Maverick.jpg" alt="">
+        <div class="card-content">
+            <h2>Top Gun Maverick</h2>
+            <p>Hollywood fighter jet and military action movie.</p>
+            <div class="bottom">
+                <div class="rating">⭐ 8.9</div>
+                <button>Watch</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
